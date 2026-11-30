@@ -1,5 +1,5 @@
 # Roblox Influencer Program Unethical Videos
-Generated November 29, 2026<br>
+Generated November 30, 2026<br>
 Report URL: https://github.com/TheBotAvenger/Roblox-Influencer-Program-Unethical-Videos/blob/master/report.md
 
 ## Purpose
@@ -183,8 +183,8 @@ to the report if this happens.
 
 ### Video Metrics
 * Total videos: 1,249,952 videos
-* Total videos found that match keywords: 63,451 videos
-  * Total unprocessed videos: 17,431 videos
+* Total videos found that match keywords: 63,501 videos
+  * Total unprocessed videos: 17,481 videos
 * Total videos found that are processed and marked: 2,811 videos 
   * Information Collection: 2,026 videos
   * Non-Giftcard Robux Giveaways: 651 videos
