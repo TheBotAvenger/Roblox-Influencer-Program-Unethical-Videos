@@ -1,5 +1,5 @@
 # Roblox Influencer Program Unethical Videos
-Generated December 6, 2026<br>
+Generated December 7, 2026<br>
 Report URL: https://github.com/TheBotAvenger/Roblox-Influencer-Program-Unethical-Videos/blob/master/report.md
 
 ## Purpose
@@ -182,9 +182,9 @@ since they can't be discovered or watched by viewers. Private videos may be made
 to the report if this happens.
 
 ### Video Metrics
-* Total videos: 1,252,396 videos
-* Total videos found that match keywords: 63,501 videos
-  * Total unprocessed videos: 17,481 videos
+* Total videos: 1,252,667 videos
+* Total videos found that match keywords: 63,561 videos
+  * Total unprocessed videos: 17,541 videos
 * Total videos found that are processed and marked: 2,811 videos 
   * Information Collection: 2,026 videos
   * Non-Giftcard Robux Giveaways: 651 videos
@@ -211,7 +211,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * Amberry (Amberrry)
 * Andiesita (andieuscanga)
 * Andre Nicholas (andrhevn21)
-* andshot (Andshotx)
+* Andshot (Andshotx)
 * Angelazz (Angelazz)
 * Angeltanked (angelchopped)
 * AnielicA (ANIELICA01)
@@ -446,7 +446,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * Jeny\_Punker (Jeny\_Punker)
 * JesuaCunnigham (Jesua_Cunnigham)
 * JixxyJax (JixxyJax)
-* Joao joao (vvulto)
+* Joao joao (Joao_joaooficial)
 * Joe Albanese (Joey_Albanese)
 * JoeyDaPrayer (mrjojoman131)
 * JoJocraftHP (JoJocraftHP)
@@ -519,7 +519,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * luvxshine (luvxsh1ne3)
 * Luzablxx (Lzablxx)
 * M4DARA TR (MADARATRTRTR)
-* Mackenzie Turner Roblox (MackenzieTurnerYT)
+* Mackenzie Turner Roblox (UN1716321234)
 * Magicbus (MeMagicbus)
 * Mahdi (MahdiAlNur)
 * Mahdi (RealMahadi)
@@ -659,8 +659,8 @@ The following channels had nothing appear with manual searching. Videos may exis
 * Rod Velloso (viddrox)
 * RodrigoMC10 (RodrigoMC1096)
 * Rogurt (CheesyMoab)
-* roxhi roblox (12345roxyhi12345)
 * RoxiCake Gamer (RoxiiiCakeee)
+* roxy (12345roxyhi12345)
 * Royale Dior (RoyaleDior)
 * Ruby Games (DefoNOTruby_rube)
 * RufflesOfficial (RufflesPlaysMC)
@@ -682,6 +682,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * ShanePlays (SGC_Shane)
 * SharkBlox (SharkBL0X)
 * Shaylo (YTshaylo)
+* Shayph (Shayph)
 * Shiloh (okgamerman)
 * ShisuiXI (Sh1suiXI)
 * ShowBlox (IM_Celestial)
