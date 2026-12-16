@@ -1,5 +1,5 @@
 # Roblox Influencer Program Unethical Videos
-Generated December 15, 2026<br>
+Generated December 16, 2026<br>
 Report URL: https://github.com/TheBotAvenger/Roblox-Influencer-Program-Unethical-Videos/blob/master/report.md
 
 ## Purpose
@@ -185,10 +185,10 @@ to the report if this happens.
 * Total videos: 1,257,638 videos
 * Total videos found that match keywords: 63,645 videos
   * Total unprocessed videos: 17,625 videos
-* Total videos found that are processed and marked: 2,811 videos 
+* Total videos found that are processed and marked: 2,810 videos 
   * Information Collection: 2,026 videos
   * Non-Giftcard Robux Giveaways: 651 videos
-  * Other: 99 videos
+  * Other: 98 videos
   * Phishing: 35 videos
 
 ### No Videos Found
@@ -716,6 +716,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * stream CA Roblox (stream\_CA and Dominus\_CA)
 * Striker180x (strikerl80x)
 * STUD (s7ud)
+* Sudon (sudonrblx)
 * SugarBlox (ourfire and ChrisOurFire)
 * SulyMazing (iamtheonepoundfish)
 * SunnyxMisty (xSunnyxMistyx)
@@ -8735,11 +8736,6 @@ The following channels had nothing appear with manual searching. Videos may exis
     * YOUTUBERS VS ILUMINATI VIDEO REACCION EPICA CON XONNEK \*MUESTRO MI CARA\*
       * Contains an ad for the information collection website irobux.com.
       * URL: https://www.youtube.com/watch?v=gYBSdkTFOtY
-* Sudon (sudonrblx)
-  * Other
-    * The BEST Roblox Games Based On Your FAVORITE Anime!
-      * Description references the Roblox gambling website rbxgold.com.
-      * URL: https://www.youtube.com/watch?v=46r5Icthahk
 * Suliin18YT (Suliin18YTT)
   * Non-Giftcard Robux Giveaways
     * MI PRIMER MASCOTA Y COMPRO LA CASA DE HADAS - ADOPT ME ROBLOX
