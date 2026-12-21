@@ -1,5 +1,5 @@
 # Roblox Influencer Program Unethical Videos
-Generated December 20, 2026<br>
+Generated December 21, 2026<br>
 Report URL: https://github.com/TheBotAvenger/Roblox-Influencer-Program-Unethical-Videos/blob/master/report.md
 
 ## Purpose
@@ -182,9 +182,9 @@ since they can't be discovered or watched by viewers. Private videos may be made
 to the report if this happens.
 
 ### Video Metrics
-* Total videos: 1,257,638 videos
-* Total videos found that match keywords: 63,645 videos
-  * Total unprocessed videos: 17,625 videos
+* Total videos: 1,257,912 videos
+* Total videos found that match keywords: 63,727 videos
+  * Total unprocessed videos: 17,707 videos
 * Total videos found that are processed and marked: 2,810 videos 
   * Information Collection: 2,026 videos
   * Non-Giftcard Robux Giveaways: 651 videos
@@ -395,7 +395,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * GroovyDominoes52 (GroovyDominoes52)
 * Gunslaya (iGunslaya)
 * GusGus (soy_gusanitogus)
-* Hakobe (PHMittensSTARCreator)
+* Hakobe (itsmisterpilotwo)
 * HandN (xHandNx)
 * hannnahlovescows (hannnahlovescows)
 * HappyBlack (HappyThreePro)
@@ -474,6 +474,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * KHORTEX (StarCodeKTX)
 * Kiki (KikiRecsRP)
 * Kim on Roblox (KimonRoblox22)
+* Kin Tin Plays - Roblox and More (KinTinPlays)
 * Kindly Keyin (KindlyKeyin)
 * King Luffy (KingLuffy_YTsub2me)
 * KingOfYouTube (WELIX)
