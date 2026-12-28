@@ -1,5 +1,5 @@
 # Roblox Influencer Program Unethical Videos
-Generated December 27, 2026<br>
+Generated December 28, 2026<br>
 Report URL: https://github.com/TheBotAvenger/Roblox-Influencer-Program-Unethical-Videos/blob/master/report.md
 
 ## Purpose
@@ -183,8 +183,8 @@ to the report if this happens.
 
 ### Video Metrics
 * Total videos: 1,260,726 videos
-* Total videos found that match keywords: 63,727 videos
-  * Total unprocessed videos: 17,707 videos
+* Total videos found that match keywords: 63,821 videos
+  * Total unprocessed videos: 17,801 videos
 * Total videos found that are processed and marked: 2,810 videos 
   * Information Collection: 2,026 videos
   * Non-Giftcard Robux Giveaways: 651 videos
@@ -211,7 +211,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * Amberry (Amberrry)
 * Andiesita (andieuscanga)
 * Andre Nicholas (andrhevn21)
-* Andshot (Andshotx)
+* Andy & Jovanna News (Andshotx)
 * Angelazz (Angelazz)
 * Angeltanked (angelchopped)
 * AnielicA (ANIELICA01)
@@ -618,7 +618,7 @@ The following channels had nothing appear with manual searching. Videos may exis
 * pixiiuwu (pixiiuwuu)
 * Play with me - Apps and Games (da\_dania and kaan\_xy2)
 * Plech (SoyPlechango)
-* Plique Games (PliqueYT)
+* Plique Games (Pliqueeofc)
 * PMdamiann (PMdamiann)
 * Pobre Também Dubla (gruzinhoofc)
 * PolarCub (PolarCub)
@@ -9077,7 +9077,7 @@ The following channels had nothing appear with manual searching. Videos may exis
     * TESTEI os PERSONAGENS 2 ESTRELAS e FIQUEI SURPRESO COM O QUE ACONTECEU no ALL STAR TOWER DEFENSE !!
       * Description references the data collection website gemsloot.com.
       * URL: https://www.youtube.com/watch?v=wiFE9lwpRYE
-* YoSoyLoki (YoSoyLokiYT)
+* YoSoyLoki (YoSoyLokiRBX)
   * Other
     * MAMA CLAUS LOCA SE ENAMORA DE MI en BROOKHAVEN - Roblox YoSoyLoki
       * Description references the "black market for limiteds and Robux" ro.place.
